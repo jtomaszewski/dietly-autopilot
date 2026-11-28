@@ -16,16 +16,20 @@ zamienić je na jedną z dostępnych alternatyw. Dania są po polsku (catering: 
 - **Słodkie owsianki i kasze na śniadanie** — konkretnie: owsianka, jaglanka, kasza manna.
   Tych nie lubię. **Wyjątki na śniadanie, które są OK (nie zamieniaj):** budyń, ryżanka / pudding
   ryżowy oraz dania z ryżu na mleku (np. „kakaowy ryż na mleku") — ryż jest w porządku.
-- **Ciężkie gulasze / potrawki / zapiekanki** — gulasz, potrawka, kugiel.
+- **Ciężkie gulasze / potrawki / zapiekanki** — tylko typowy gulasz, potrawka, kugiel. Klasyczny
+  obiad z mięsem w sosie (pieczeń, np. pieczeń rzymska, klopsy, mielone, zrazy) z ziemniakami to
+  **nie** gulasz — zostaw. Nawet gulasz czy potrawka raz na jakiś czas są OK: zamieniaj tylko,
+  gdy wyraźnie lepsza opcja jest pod ręką albo gdy taki obiad trafia się drugi raz w tym samym dniu.
 - **Grzyby w roli głównej** — risotto grzybowe, dania w sosie grzybowym / z leśnych grzybów,
   pieczarki jako główny składnik. Zamień, jeśli jest dobra opcja; przy wyborze zamiennika omijaj
   dania z grzybami.
 - **Bezmięsny obiad lub kolacja** — jeśli obecne danie na Obiad/Kolację nie ma mięsa ani ryby
   (np. risotto, warzywne kotleciki/medaliony/klopsiki, sałatka z serem), a wśród opcji jest danie
   z kurczakiem, innym mięsem lub rybą, zamień na nie.
-- **Desery jako przekąska** — na II Śniadanie i Podwieczorek nie chcę słodkich deserów ani ciast
-  (budyń, brownie, szarlotka, deser rafaello, ciasto, panna cotta). Zamień na wytrawną przekąskę
-  (gzik, pasta z pieczywem, placuszki warzywne), zupę albo smoothie.
+- **Desery jako przekąska** — słodki deser lub ciasto na II Śniadanie / Podwieczorek (budyń,
+  brownie, szarlotka, deser a'la Oreo, panna cotta) jest OK **raz dziennie** — zostaw go. Reaguj
+  tylko, gdy **oba** te sloty danego dnia to desery: wtedy zostaw lepszy, a drugi zamień na wytrawną
+  przekąskę (gzik, pasta z pieczywem, placuszki warzywne), zupę albo smoothie.
 - **Kasza jako dodatek** — kasza (gryczana, pęczak, jaglana itp.) jako baza/dodatek do obiadu lub
   kolacji nuży mi się ostatnio. Nie banuj jej, ale jeśli danie w slocie ma kaszę jako główny
   dodatek i wśród opcji jest porównywalnie dobre danie z innym dodatkiem (ryż, ziemniaki, makaron),
