@@ -5,7 +5,7 @@
 #   WEEKDAY=5 HOUR=7 scripts/install-schedule.sh   # Fridays 07:00 (0 = Sunday … 6 = Saturday)
 #   scripts/install-schedule.sh --uninstall
 #
-# If the Mac is asleep at that time, launchd runs the job once it wakes.
+# If the Mac is asleep or offline at that time, the run waits until it is awake and online.
 # Output goes to ~/.dietly-autopilot/weekly.log.
 set -euo pipefail
 

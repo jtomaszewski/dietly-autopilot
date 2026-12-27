@@ -159,7 +159,7 @@ at `temperature 0` with a strict JSON schema.
 
 Editing closes ~1.5 days before each delivery, and menus are published only ~6–10 days ahead, so
 run at least weekly. On macOS, install the bundled launchd job — it runs `apply --email` every
-Saturday at 08:00 (or as soon as the Mac wakes, if it was asleep):
+Saturday at 08:00 (or once the Mac is awake and online, if it wasn't):
 
 ```bash
 scripts/install-schedule.sh                       # Saturdays 08:00
@@ -173,6 +173,7 @@ Output goes to `~/.dietly-autopilot/weekly.log`. The job runs whatever is checke
 `--email` (any `apply` / `dry-run`) mails `DIETLY_SUMMARY_TO` (default: your Dietly email) the menu
 for **every published upcoming day**: each slot's dish + kcal, with ✏️ on what the run switched and why,
 plus how many later days Dietly hasn't published yet.
+It starts once the machine has been online for 30 seconds, and starts over (3 attempts) if the network drops.
 If the run fails, it emails the error instead. Mail goes through [Resend](https://resend.com): set
 `RESEND_API_KEY` and `DIETLY_SUMMARY_FROM` (an address on a domain verified in Resend) in `.env`.
 
