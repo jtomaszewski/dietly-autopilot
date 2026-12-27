@@ -33,7 +33,8 @@ export async function gatherDay(
   let menu: MenuMeal[];
   try {
     menu = await client.getDayMenu(orderId, delivery.deliveryId);
-  } catch {
+  } catch (e) {
+    if (!(e instanceof HttpError)) throw e; // a dropped connection is not an unpublished menu
     return [];
   }
   const slots: SlotInput[] = [];

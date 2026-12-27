@@ -9,6 +9,7 @@
  *
  * --email mails a summary of every published upcoming day's menu to DIETLY_SUMMARY_TO when the run ends,
  * or the error if it fails — meant for the weekly scheduled `apply` (scripts/install-schedule.sh).
+ * It first waits until the machine is awake and online, and starts over if the network drops.
  *
  * --options prints, under each slot, the full list of alternatives (marked: chosen / current),
  * so you can skim each day's menu and decide whether to tweak GUIDELINES.md or pick differently.
@@ -19,6 +20,7 @@ import { extractCorrections, replayCorrections } from './corrections.ts';
 import { decideDayLLM, type SlotDecision, type SlotInput } from './llm.ts';
 import { logApply, logPlan, readLog } from './log.ts';
 import { sendEmail } from './mail.ts';
+import { runWhenOnline } from './online.ts';
 import {
   applySwaps,
   buildPlan,
@@ -245,7 +247,8 @@ async function applyAndConfirm(
 }
 
 const args = parseArgs(process.argv.slice(2));
-main(args).catch(async (e) => {
+const run = args.email ? runWhenOnline(() => main(args)) : main(args);
+run.catch(async (e) => {
   const message = e instanceof Error ? e.message : String(e);
   console.error('Error:', message);
   if (args.email) {
